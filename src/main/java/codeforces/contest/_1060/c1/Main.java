@@ -1,4 +1,4 @@
-package codeforces.contest._1060.c;
+package codeforces.contest._1060.c1;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
@@ -14,6 +14,11 @@ import java.util.Scanner;
 import java.util.Set;
 import java.util.stream.IntStream;
 
+/**
+ * <p>C1. No Cost Too Great (Easy Version)</p>
+ * <p>Verdict: Not Submitted</p>
+ * <p>Link: <a href="https://codeforces.com/contest/2154/problem/C1">Codeforces</a></p>
+ */
 public class Main {
     public static void main(final String... args) {
         final Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 8));

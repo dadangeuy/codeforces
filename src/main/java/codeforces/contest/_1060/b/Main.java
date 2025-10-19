@@ -5,6 +5,11 @@ import java.io.BufferedOutputStream;
 import java.io.PrintWriter;
 import java.util.Scanner;
 
+/**
+ * <p>B. Make it Zigzag</p>
+ * <p>Verdict: Pretests passed</p>
+ * <p>Link: <a href="https://codeforces.com/contest/2154/problem/B">Codeforces</a></p>
+ */
 public class Main {
     public static void main(final String... args) {
         final Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 8));

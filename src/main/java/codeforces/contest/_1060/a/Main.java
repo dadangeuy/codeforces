@@ -6,6 +6,11 @@ import java.io.PrintWriter;
 import java.util.Scanner;
 import java.util.stream.IntStream;
 
+/**
+ * <p>A. Notelock</p>
+ * <p>Verdict: Pretests passed</p>
+ * <p>Link: <a href="https://codeforces.com/contest/2154/problem/A">Codeforces</a></p>
+ */
 public class Main {
     public static void main(final String... args) {
         final var in = new Scanner(new BufferedInputStream(System.in, 1 << 8));
