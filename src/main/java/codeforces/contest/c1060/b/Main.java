@@ -1,4 +1,4 @@
-package codeforces.contest._1060.b;
+package codeforces.contest.c1060.b;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;

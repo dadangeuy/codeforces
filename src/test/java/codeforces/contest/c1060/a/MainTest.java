@@ -1,4 +1,4 @@
-package codeforces.contest._1060.a;
+package codeforces.contest.c1060.a;
 
 import codeforces.helper.TestHelper;
 import org.junit.jupiter.api.Test;
